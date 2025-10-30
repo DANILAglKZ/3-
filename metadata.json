@@ -1,0 +1,5 @@
+{
+  "name": "React 3D Cube Viewer",
+  "description": "A simple web application that displays a rotating 3D cube using React and Three.js. The scene is interactive and demonstrates basic 3D rendering in the browser.",
+  "requestFramePermissions": []
+}
